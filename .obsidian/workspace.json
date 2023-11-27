@@ -1,0 +1,160 @@
+{
+  "main": {
+    "id": "741ab325461d1396",
+    "type": "split",
+    "children": [
+      {
+        "id": "ae4c9c385625f979",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c93d4a9e1de75074",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "projects/proxmox/proxmox-terraform.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b5baca986c54cd94",
+    "type": "split",
+    "children": [
+      {
+        "id": "837e4e8060d9aa83",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f5c24d49e9f206c6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "98e9f54fd7482f07",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "82fdb4fae3a5a46a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0dd3ec21a70dc685",
+    "type": "split",
+    "children": [
+      {
+        "id": "c8821283f6b0fa2d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3905546b8aff65e7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "projects/proxmox/proxmox-terraform.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "676a3af7fadc7faa",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "projects/proxmox/proxmox-terraform.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "627b2dccce191c3b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "62b7b79cdf956c9e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "projects/proxmox/proxmox-terraform.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "c93d4a9e1de75074",
+  "lastOpenFiles": [
+    "projects/proxmox/proxmox-vms.md",
+    "projects/proxmox/proxmox-terraform.md",
+    "home.md",
+    "projects/proxmox/migrate-proxmox-2023.md",
+    "projects/traefik/traefik.md",
+    "projects/proxmox",
+    "issues/Untitled.md",
+    "issues"
+  ]
+}
